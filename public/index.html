@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AOR</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="animData.js"></script>
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <div class="loader d-n"></div>
+    <input id="chat" class="d-n" type="text" placeholder="Enter message">
+
+    <div id="start-screen-wrap">
+        <canvas id="start-screen"></canvas>
+        <div id="start-screen-content">
+            <h1 id="game-title">ArenaOfRise</h1>
+            <div class="start-controls">
+                <input id="nickname" type="text" placeholder="Enter your name">
+                <button id="play-button">Play</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="delete-dialog" class="d-n">
+        <img src="assets/warning.svg" alt="Warning" id="delete-icon">
+        <h2>Are you sure you want to delete it?</h2>
+        <div id="delete-actions">
+            <button id="confirm-delete-btn">Yes</button>
+            <button id="cancel-delete-btn">No</button>
+        </div>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <div id="inventory-wrap">
+        <div id="inventory">
+            <div class="item" data-id="0"><span>0x</span> <img></div>
+            <div class="item" data-id="1"><span>0x</span> <img></div>
+            <div class="item" data-id="2"><span>0x</span> <img></div>
+            <div class="item" data-id="3"><span>0x</span> <img></div>
+            <div class="item" data-id="4"><span>0x</span> <img></div>
+            <div class="item" data-id="5"><span>0x</span> <img></div>
+            <div class="item" data-id="6"><span>0x</span> <img></div>
+        </div>
+    </div>
+</body>
+
+</html>
